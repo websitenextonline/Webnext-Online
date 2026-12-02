@@ -709,6 +709,20 @@ nav{transition:background .3s,box-shadow .3s,color .3s}nav.tr{background:transpa
 @media(prefers-reduced-motion:reduce){.wn-team-directory .wn-member-card,.wn-member-card::before,.wn-member-photo{transition:none}.wn-team-directory .wn-member-card:hover,.wn-member-card:hover .wn-member-photo{transform:none}}
 </style>
 
+
+<style id="wn-about-team-style">
+.wn-about-team>summary{cursor:pointer;list-style:none;text-align:left}
+.wn-about-team>summary::-webkit-details-marker{display:none}
+.wn-about-team .wn-leader-name{display:block;margin:4px 0;color:var(--n);font-size:clamp(22px,3vw,32px);font-weight:700;line-height:1.12;letter-spacing:-.02em}
+.wn-about-team .wn-leader-desc{display:block;color:var(--m)}
+.wn-about-team .wn-team-arrow svg{width:16px;height:16px;transition:transform .25s ease}
+.wn-about-team[open] .wn-team-arrow svg{transform:rotate(180deg)}
+.wn-about-team[open]>.wn-team-directory{animation:wn-team-reveal .3s ease both}
+.wn-about-team .wn-team-directory{margin-top:12px}
+.wn-about-team .wn-team-full-link{margin:2px 0 0}
+@keyframes wn-team-reveal{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.wn-about-team[open]>.wn-team-directory{animation:none}.wn-about-team .wn-team-arrow svg{transition:none}}
+</style>
 <style id="wn-mobile-fix-inline">/* WebNextOnline mobile layout patch – 2026-11-19 */
 @media(max-width:760px){
 html,body{max-width:100%;overflow-x:clip}
@@ -1031,19 +1045,6 @@ html,body{max-width:100%;overflow-x:clip}
     transition:none;
   }
 }
-</style>
-<style id="wn-about-team-style">
-.wn-about-team>summary{cursor:pointer;list-style:none;text-align:left}
-.wn-about-team>summary::-webkit-details-marker{display:none}
-.wn-about-team .wn-leader-name{display:block;margin:4px 0;color:var(--n);font-size:clamp(22px,3vw,32px);font-weight:700;line-height:1.12;letter-spacing:-.02em}
-.wn-about-team .wn-leader-desc{display:block;color:var(--m)}
-.wn-about-team .wn-team-arrow svg{width:16px;height:16px;transition:transform .25s ease}
-.wn-about-team[open] .wn-team-arrow svg{transform:rotate(180deg)}
-.wn-about-team[open]>.wn-team-directory{animation:wn-team-reveal .3s ease both}
-.wn-about-team .wn-team-directory{margin-top:12px}
-.wn-about-team .wn-team-full-link{margin:2px 0 0}
-@keyframes wn-team-reveal{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:translateY(0)}}
-@media(prefers-reduced-motion:reduce){.wn-about-team[open]>.wn-team-directory{animation:none}.wn-about-team .wn-team-arrow svg{transition:none}}
 </style>
 </head><body>
 <nav id="nav"><a href="#home" class="lg"><span class="logo wn-brand-logo"><img decoding="async" src="assets/site-images/24dc0e9895de97.webp" alt="WebNextOnline logo"></span>WebNextOnline</a>
