@@ -1,19 +1,11 @@
 [
   {
-    "title": "Website banwane se pehle homepage ka live preview kaise banayein",
+    "title": "How to Preview Your Website Before You Build It",
     "url": "/blog/website-preview-before-you-build/",
-    "summary": "WebNextOnline Try It Live mein apna business name, colours aur layout set karein. Desktop aur mobile preview compare karke apna website brief tayyar karein.",
+    "summary": "Use WebNextOnline’s Try It Live builder to compare homepage layouts, check your mobile preview, and turn it into a clear design brief.",
     "category": "Website Planning",
     "date": "2026-12-03",
     "cover": "/assets/blog/website-preview.svg",
     "coverAlt": "Illustration showing a website preview on desktop and mobile."
-  },
-  {
-    "title": "Pakistan mein website ka kharcha kaise calculate karein?",
-    "url": "/guides/website-cost-pakistan/",
-    "summary": "Pages, features, hosting aur maintenance ko alag karke apne website budget ki planning karein.",
-    "category": "Website Planning",
-    "cover": "/assets/blog/website-budget.svg",
-    "coverAlt": "Illustration of a website budget checklist."
   }
 ]
