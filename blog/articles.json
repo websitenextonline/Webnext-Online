@@ -5,7 +5,9 @@
     "summary": "Use WebNextOnline’s Try It Live builder to compare homepage layouts, check your mobile preview, and turn it into a clear design brief.",
     "category": "Website Planning",
     "date": "2026-12-03",
-    "cover": "/assets/blog/website-preview.svg",
-    "coverAlt": "Illustration showing a website preview on desktop and mobile."
+    "cover": "/assets/blog/harbour-cafe-website-preview.webp",
+    "coverAlt": "The Harbour Café website preview displayed on a laptop and phone.",
+    "coverWidth": 1500,
+    "coverHeight": 1000
   }
 ]
