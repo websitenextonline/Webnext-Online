@@ -735,6 +735,15 @@ nav{transition:background .3s,box-shadow .3s,color .3s}nav.tr{background:transpa
 
 
 
+
+<style id="wn-falak-car-fit">
+/* Keep the entire vehicle visible instead of inheriting thumbnail cropping. */
+#vp #pgrid .wn-real-project .th img[src="/assets/falak-portfolio-car.webp"]{
+  box-sizing:border-box;object-fit:contain!important;object-position:center!important;
+  padding:clamp(26px,3vw,44px) clamp(18px,2.5vw,38px) 13px!important;
+  transform:none!important;
+}
+</style>
 <style id="wn-mobile-fix-inline">/* WebNextOnline mobile layout patch – 2026-11-19 */
 @media(max-width:760px){
 html,body{max-width:100%;overflow-x:clip}
@@ -1056,14 +1065,6 @@ html,body{max-width:100%;overflow-x:clip}
     transform:none;
     transition:none;
   }
-}
-</style>
-<style id="wn-falak-car-fit">
-/* Keep the entire vehicle visible instead of inheriting thumbnail cropping. */
-#vp #pgrid .wn-real-project .th img[src="/assets/falak-portfolio-car.webp"]{
-  box-sizing:border-box;object-fit:contain!important;object-position:center!important;
-  padding:clamp(26px,3vw,44px) clamp(18px,2.5vw,38px) 13px!important;
-  transform:none!important;
 }
 </style>
 </head><body>
