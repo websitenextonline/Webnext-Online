@@ -3,6 +3,16 @@
 "use strict";
 const PROJECTS=[
  {
+   "url": "https://falakchauffeurtourismservices.com/",
+   "category": "Chauffeur & Tourism",
+   "name": "Falak Chauffeur & Tourism Services",
+   "domain": "falakchauffeurtourismservices.com",
+   "description": "Dubai chauffeur website showcasing luxury vehicles, airport transfers, and private trips.",
+   "image": "/assets/falak-portfolio-car.webp",
+   "imageAlt": "Mercedes sedan featured on the Falak Chauffeur website",
+   "featured": true
+ },
+ {
   "url": "https://addastravels.com/",
   "category": "Umrah & Travel",
   "name": "Addas Travels",
@@ -525,17 +535,18 @@ function makeCard(p,i){
  card.style.setProperty("--i","0");
  const th=document.createElement("div");th.className="th";
  const img=document.createElement("img");img.loading="lazy";img.decoding="async";
- img.alt=p.name+" website preview";
- img.src="https://s.wordpress.com/mshots/v1/"+encodeURIComponent(p.url)+"?w=1000";
+ img.alt=p.imageAlt||p.name+" website preview";
+ if(p.featured){th.style.background="radial-gradient(ellipse at 50% 58%, #b7d5ea 0%, #55758e 57%, #18354e 100%)";img.style.cssText="object-fit:contain;object-position:center;padding:14px 18px 4px;filter:drop-shadow(0 10px 13px #05274472)";img.width=550;img.height=274;}
+ img.src=p.image||("https://s.wordpress.com/mshots/v1/"+encodeURIComponent(p.url)+"?w=1000");
  img.addEventListener("error",function(){th.classList.add("wn-preview-missing");img.style.display="none";});
  th.appendChild(img);
- const badge=document.createElement("span");badge.className="bdg";badge.textContent=typeOf(p);th.appendChild(badge);
+ const badge=document.createElement("span");badge.className="bdg";badge.textContent=p.featured?"Featured":typeOf(p);th.appendChild(badge);
  const body=document.createElement("div");body.className="bd2";
  const title=document.createElement("h3");title.textContent=p.name;body.appendChild(title);
  const small=document.createElement("small");small.textContent=p.domain;body.appendChild(small);
  const desc=document.createElement("p");desc.textContent=p.description;body.appendChild(desc);
  const tags=document.createElement("div");tags.className="tg";
- for(const v of [typeOf(p),"Website",p.status||"Live project"]){const tag=document.createElement("span");tag.textContent=v;tags.appendChild(tag)}
+ for(const v of [typeOf(p),p.featured?"Dubai, UAE":"Website",p.status||"Live project"]){const tag=document.createElement("span");tag.textContent=v;tags.appendChild(tag)}
  body.appendChild(tags);
  const link=document.createElement("a");link.className="lk";link.href=p.url;link.target="_blank";link.rel="noopener noreferrer";link.textContent="Visit original website ↗";link.style.cssText="display:inline-block;margin-top:12px;text-decoration:none;cursor:pointer";body.appendChild(link);
  const bar=document.createElement("i");bar.className="bar";card.append(th,body,bar);
