@@ -1,5 +1,16 @@
 [
   {
+    "title": "A Small-Business Website Launch Checklist",
+    "url": "/blog/small-business-website-launch-checklist/",
+    "summary": "Check contact links, mobile usability, search settings and ownership before you announce your new website.",
+    "category": "Website Planning",
+    "date": "2026-12-04",
+    "cover": "/assets/blog/bicycle-workshop-launch-checklist.webp",
+    "coverAlt": "A laptop and paper checklist on the counter of a bicycle repair workshop.",
+    "coverWidth": 1500,
+    "coverHeight": 1000
+  },
+  {
     "title": "How to Preview Your Website Before You Build It",
     "url": "/blog/website-preview-before-you-build/",
     "summary": "Use WebNextOnline’s Try It Live builder to compare homepage layouts, check your mobile preview, and turn it into a clear design brief.",
