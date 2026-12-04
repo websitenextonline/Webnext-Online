@@ -3,21 +3,18 @@
 "use strict";
 const PROJECTS=[
  {
-   "url": "https://falakchauffeurtourismservices.com/",
-   "category": "Chauffeur & Tourism",
-   "name": "Falak Chauffeur & Tourism Services",
-   "domain": "falakchauffeurtourismservices.com",
-   "description": "Dubai chauffeur website showcasing luxury vehicles, airport transfers, and private trips.",
-   "image": "/assets/falak-portfolio-car.webp",
-   "imageAlt": "Mercedes sedan featured on the Falak Chauffeur website",
-   "featured": true
- },
- {
   "url": "https://addastravels.com/",
   "category": "Umrah & Travel",
   "name": "Addas Travels",
   "domain": "addastravels.com",
   "description": "Umrah travel website with package options, pilgrimage guidance, and hotel information for Makkah and Madinah."
+ },
+ {
+  "url": "https://manimotorsandrentalcarsdubai.com/",
+  "category": "Chauffeur & Tourism",
+  "name": "MANI First Class Chauffeur",
+  "domain": "manimotorsandrentalcarsdubai.com",
+  "description": "Dubai chauffeur and car rental website with a vehicle gallery, chauffeur services, and booking enquiries."
  },
  {
   "url": "https://trtpackaging.com/",
