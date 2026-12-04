@@ -31,11 +31,11 @@ const PROJECTS=[
   "description": "Mahé transport site for Seychelles airport pickups, private transfers and island sightseeing tours."
  },
  {
-  "url": "https://duffyroof.com/",
-  "category": "House Renovation",
-  "name": "Duffy Roofing",
-  "domain": "duffyroof.com",
-  "description": "Roofing and restoration website covering emergency work, construction, upgrades and renovation services."
+  "url": "https://falakchauffeurtourismservices.com/",
+  "category": "Chauffeur & Tourism",
+  "name": "Falak Chauffeur & Tourism Services",
+  "domain": "falakchauffeurtourismservices.com",
+  "description": "Dubai chauffeur website showcasing luxury vehicles, airport transfers, and chauffeur services."
  },
  {
   "url": "https://applehub.ae/",
