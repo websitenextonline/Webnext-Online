@@ -1,5 +1,16 @@
 [
   {
+    "title": "Maps Lead Finder",
+    "url": "/blog/maps-lead-finder/",
+    "summary": "Use the Maps Lead Finder Chrome extension to save available local business details and turn a CSV export into a reviewed shortlist.",
+    "category": "Business Research",
+    "date": "2026-12-05",
+    "cover": "/assets/blog/maps-lead-finder-hero.webp",
+    "coverAlt": "A laptop displaying an illustrative street map on a wooden studio desk.",
+    "coverWidth": 1500,
+    "coverHeight": 1000
+  },
+  {
     "title": "A Small-Business Website Launch Checklist",
     "url": "/blog/small-business-website-launch-checklist/",
     "summary": "Check contact links, mobile usability, search settings and ownership before you announce your new website.",
