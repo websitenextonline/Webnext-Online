@@ -1,5 +1,16 @@
 [
   {
+    "title": "How to Build a Small-Business Brand Kit and Logo",
+    "url": "/blog/small-business-brand-kit-and-logo/",
+    "summary": "Choose a colour palette, test a logo at small sizes, and preview both on a sample website before you commit.",
+    "category": "Branding",
+    "date": "2026-12-06",
+    "cover": "/assets/blog/fernwick-brand-kit-hero.webp",
+    "coverAlt": "Forest-green and cream brand swatches, a pressed leaf emblem, and an amber candle jar on an oak desk.",
+    "coverWidth": 1500,
+    "coverHeight": 1000
+  },
+  {
     "title": "Maps Lead Finder",
     "url": "/blog/maps-lead-finder/",
     "summary": "Use the Maps Lead Finder Chrome extension to save available local business details and turn a CSV export into a reviewed shortlist.",
