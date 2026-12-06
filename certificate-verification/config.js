@@ -1,5 +1,5 @@
-// Public client configuration only. Never put a service-role or secret key here.
+// Public publishable client key only.
 window.WNO_CERT_CONFIG = {
-  url: '',
-  publishableKey: ''
+  "url": "https://bosmvjfghszmiyzxqzkh.supabase.co",
+  "publishableKey": "sb_publishable_JQW7690wdroVvsk_6wXDAg_TJivl8gd"
 };
