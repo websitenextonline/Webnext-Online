@@ -1072,6 +1072,30 @@ html,body{max-width:100%;overflow-x:clip}
   }
 }
 </style>
+<style id="wn-compact-nav-20261208">
+/* Shared compact navigation: preserve all destinations and prevent overflow. */
+#nav{box-sizing:border-box;gap:16px;padding:calc(8px + env(safe-area-inset-top,0px)) max(18px,calc((100% - 1280px)/2)) 8px;align-items:center}
+#nav .lg{white-space:nowrap;flex-shrink:0;font-size:14px;gap:8px}
+#nav .logo{width:40px;height:40px}
+#nav .ln{gap:clamp(10px,1.05vw,17px);align-items:center}
+#nav .ln a{font-size:12px;white-space:nowrap}
+#nav .wn-nav-actions{gap:0;flex-shrink:0}
+#nav .wn-nav-actions .wn-try-nav{display:none}
+#nav .wn-nav-actions .wn-contact-nav{padding:9px 14px;font-size:12px}
+#nav .wn-nav-actions .ar{display:none}
+@media(max-width:1199px){
+ #nav .ln,#nav .wn-nav-actions .wn-contact-nav{display:none}
+ #nav #bgr{display:grid;place-items:center;min-width:44px;min-height:44px;flex-shrink:0;margin-left:0}
+ #nav .wn-nav-actions{margin:0 0 0 auto}
+ #nav .wn-nav-actions .wn-try-nav{display:inline-flex;padding:8px 13px;font-size:12px}
+ #nav.open .ln{display:flex;flex-direction:column;align-items:stretch;position:absolute;top:100%;left:auto;right:max(12px,calc((100% - 1280px)/2));width:min(340px,calc(100vw - 24px));background:#fff;color:var(--n);border:1px solid var(--ln);border-radius:16px;padding:10px;gap:2px;box-shadow:0 18px 45px rgba(7,31,53,.16);max-height:calc(100dvh - 72px - env(safe-area-inset-top,0px));overflow:auto;overscroll-behavior:contain}
+ #nav.open .ln a{display:flex;align-items:center;min-height:44px;padding:8px 12px;border-radius:8px;font-size:14px;white-space:normal}
+ #nav.open .ln a::after{display:none}
+ #nav.open .ln a:hover,#nav.open .ln a.on,#nav.open .ln a[aria-current=page]{background:#edf5ff;color:var(--d)}
+}
+@media(max-width:420px){#nav{gap:8px;padding-left:12px;padding-right:12px}#nav .lg{font-size:13px;gap:6px}#nav .logo{width:36px;height:36px}#nav .wn-nav-actions .wn-try-nav{font-size:11px;padding:7px 9px}}
+@media(max-width:340px){#nav .wn-nav-actions .wn-try-nav{display:none}}
+</style>
 </head><body>
 <nav id="nav"><a href="#home" class="lg"><span class="logo wn-brand-logo"><img decoding="async" src="assets/site-images/24dc0e9895de97.webp" alt="WebNextOnline logo"></span>WebNextOnline</a>
 <div class="ln" id="wn-nav-links"><a href="#home">Home</a><a href="/services/">Services</a><a href="#courses">Courses</a><a href="#portfolio">Portfolio</a><a href="#about">About</a><a href="#team">Team</a><a href="#try-live">Try It Live</a><a href="/blog/">Blog</a><a href="/certificate-verification/">Verify Certificate</a><a href="#contact">Contact</a></div>
@@ -1358,7 +1382,7 @@ nav.addEventListener("keydown",event=>{
     menuToggle.focus();
   }
 });
-matchMedia("(max-width:900px)").addEventListener("change",()=>setMobileMenu(false));
+matchMedia("(max-width:1199px)").addEventListener("change",()=>setMobileMenu(false));
 const ids=["home","hs-about","work","hs-services","hs-courses"].map(i=>document.getElementById(i));
 let _q=0;addEventListener("scroll",()=>{if(_q)return;_q=1;requestAnimationFrame(()=>{_q=0;const h=document.documentElement;$("#pg").style.transform=`scaleX(${scrollY/Math.max(1,h.scrollHeight-innerHeight)})`;let c="home";ids.forEach(s=>{if(s.getBoundingClientRect().top<160)c=s.id});if(location.hash=="#portfolio")c="portfolio";if(PG.includes(location.hash))c=location.hash.slice(1);nav.classList.toggle("tr",PG.includes(location.hash)?scrollY<30:false);Q("nav .ln a").forEach(a=>a.classList.toggle("on",a.getAttribute("href")=="#"+c.replace("hs-","").replace(/^work$/,"portfolio")))})},{passive:true});
 $("#up").onclick=()=>scrollTo({top:0,behavior:"smooth"});
