@@ -1,5 +1,16 @@
 [
   {
+    "title": "How to Preview a Restaurant Website Before You Build It",
+    "url": "/blog/restaurant-website-demo/",
+    "summary": "Use a restaurant demo to compare layouts on mobile, then plan a menu, opening hours and a clear next step for guests.",
+    "category": "Website Planning",
+    "date": "2026-12-13",
+    "cover": "/assets/blog/restaurant-website-demo-hero.webp",
+    "coverAlt": "Oak tables and a burgundy banquette set for dinner in a neighbourhood restaurant.",
+    "coverWidth": 1500,
+    "coverHeight": 1000
+  },
+  {
     "title": "How Long Does It Take to Build a Website?",
     "url": "/blog/website-timeline-calculator/",
     "summary": "Estimate your website timeline in working days, then see how pages, features and content readiness change your launch plan.",
