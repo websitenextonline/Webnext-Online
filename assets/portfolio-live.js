@@ -17,6 +17,13 @@ const PROJECTS=[
   "description": "Dubai chauffeur and car rental website with a vehicle gallery, chauffeur services, and booking enquiries."
  },
  {
+  "url": "https://libaasbysh.com/",
+  "category": "E-commerce Store",
+  "name": "Libaas By Sh",
+  "domain": "libaasbysh.com",
+  "description": "Premium abaya storefront with signature shades, shop and studio pages, and a mobile-first shopping experience."
+ },
+ {
   "url": "https://trtpackaging.com/",
   "category": "Packaging Industry",
   "name": "TRT Packaging Industries",
