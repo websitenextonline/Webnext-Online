@@ -43,8 +43,8 @@ jobs:
             dot_end=album_start+dots.end()
             s=s[:dot_end]+'<button type="button" class="wn-album-dot" aria-label="Show Muhammad Abuzar"></button>'+s[dot_end:]
           # Force refresh of the original horizontal Team cards renderer.
-          s=re.sub(r'(assets/team-album/album\.js)(?:\?[^"\s<>]*)?',r'\1?v=carousel-clean-v8-abuzar',s)
-          assert 'assets/team-album/album.js?v=carousel-clean-v8-abuzar' in s, 'Team renderer script missing'
+          s=re.sub(r'(assets/team-album/album\.js)(?:\?[^"\s<>]*)?',r'\1?v=carousel-clean-v9',s)
+          assert 'assets/team-album/album.js?v=carousel-clean-v9' in s, 'Team renderer script missing'
           s=s.replace('</head>',link+'\n</head>',1)
           head,tail=s.rsplit('</body>',1)
           s=head+'\n'+script+'\n</body>'+tail
