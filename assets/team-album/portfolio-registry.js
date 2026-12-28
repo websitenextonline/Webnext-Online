@@ -2,7 +2,8 @@
 (()=>{
 const members=[
  {name:'Hamza Farooq',aliases:['Hamza'],url:'/hamza-farooq/'},
- {name:'Abdul Haseeb',aliases:[],url:'/abdul-haseeb/'}
+ {name:'Abdul Haseeb',aliases:[],url:'/abdul-haseeb/'},
+ {name:'Taimoor Farooq',aliases:['Taimoor'],url:'/taimoor-farooq/'}
 ];
 const norm=s=>String(s).trim().toLowerCase();
 const find=name=>members.find(m=>[m.name,...m.aliases].some(n=>norm(n)===norm(name)));
